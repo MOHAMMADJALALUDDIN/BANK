@@ -9,14 +9,14 @@
 
 <body>
 
-
     <center>
         <header>
             <h1> INTERNET BANKING LOGIN
             </h1>
         </header>
     </center>
-     <nav align="center">
+
+    <nav align="center">
         <a href="MD_BANK.html">HOME</a> |
         <a href="Loans.html">LOANS</a> |
         <a href="BRANCHES.html">BRANCHES</a> |
@@ -25,62 +25,70 @@
         <a href="LOAN_ELIGIBILTY_CHECK.html">LOAN ELIGIBILITY</a> |
         <a href="CUSTOMER_PROFILE_UPDATE.html">UPDATE_PROFILE</a> |
         <a href="EMI_CALCULATOR.html">EMI CALCULATOR</a> |
-        <a href="CUSTOMER_CARD_APPLICATION.html">CARD APPLICATION</a>
+        <a href="CUSTOMER_CARD_APPLICATION.html">CARD APPLICATION</a> |
+        <a href="BANK_FEEDBACK.html">FEEDBACK</a>
     </nav>
+
     <hr>
+
     <main>
 
-        <form   method="post" action="ABCserverurl"  >
+        <form method="post" action="ABCserverurl">
             <table border align="center">
-                <tr>
-                    <td> <label for="">CUSTOMER ID</label>
-                    </td>
 
-                    <td >
-                        <input id="ID1" name="CUSTOMER" type="number">
-
-                    </td>
-                </tr>
                 <tr>
                     <td>
-                        <label for="">PASSWORD</label>
-
+                        <label for="ID1">CUSTOMER ID</label>
                     </td>
+
+                    <td>
+                        <input id="ID1" name="CUSTOMER" type="number">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="ID2">PASSWORD</label>
+                    </td>
+
                     <td>
                         <input id="ID2" name="PASSWORD" type="password">
+                    </td>
+                </tr>
 
-                    </td>
-                </tr>
-                <tr>
-                    <td> <label>REMEMBER ME</label>
-                    </td>
-                    <td>
-                        <input type="checkbox">
-                    </td>
-                </tr>
                 <tr>
                     <td>
-                          <button type="submit" value="LOGIN"> LOGIN </button>    
-
+                        <label for="remember">REMEMBER ME</label>
                     </td>
-                    <td>
-                                    <button type="submit" value="RESET"> RESET </button>
 
+                    <td>
+                        <input type="checkbox" id="remember">
                     </td>
                 </tr>
+
+                <tr>
+                    <td>
+                        <button type="submit" value="LOGIN">LOGIN</button>
+                    </td>
+
+                    <td>
+                        <button type="submit" value="RESET">RESET</button>
+                    </td>
+                </tr>
+
             </table>
         </form>
+
     </main>
+
     <hr>
+
     <footer>
-        <center> COPYRIGHT@MDBANK
+        <center>
+            COPYRIGHT@MDBANK
         </center>
     </footer>
 
 </body>
-
-
-
-
 
 </html>

@@ -14,7 +14,8 @@
             <h1>EMI CALCULATOR</h1>
         </header>
     </center>
-     <nav align="center">
+
+    <nav align="center">
         <a href="MD_BANK.html">HOME</a> |
         <a href="Loans.html">LOANS</a> |
         <a href="BRANCHES.html">BRANCHES</a> |
@@ -23,8 +24,10 @@
         <a href="LOAN_ELIGIBILTY_CHECK.html">LOAN ELIGIBILITY</a> |
         <a href="CUSTOMER_PROFILE_UPDATE.html">UPDATE_PROFILE</a> |
         <a href="#">EMI CALCULATOR</a> |
-        <a href="CUSTOMER_CARD_APPLICATION.html">CARD APPLICATION</a>
+        <a href="CUSTOMER_CARD_APPLICATION.html">CARD APPLICATION</a> |
+        <a href="BANK_FEEDBACK.html">FEEDBACK</a>
     </nav>
+
     <hr>
 
     <main>
@@ -32,32 +35,32 @@
             <table border align="center">
 
                 <tr>
-                    <td><label for="">LOAN AMOUNT</label></td>
-                    <td><input type="number"></td>
+                    <td><label for="loanamount">LOAN AMOUNT</label></td>
+                    <td><input type="number" id="loanamount"></td>
                 </tr>
 
                 <tr>
-                    <td><label for="">INTEREST RATE</label></td>
-                    <td><textarea rows="1" cols="7"></textarea></td>
+                    <td><label for="interestrate">INTEREST RATE</label></td>
+                    <td><textarea rows="1" cols="7" id="interestrate"></textarea></td>
                 </tr>
 
                 <tr>
-                    <td><label for="">LOAN TENURE</label></td>
-                    <td><input type="number"></td>
+                    <td><label for="loantenure">LOAN TENURE</label></td>
+                    <td><input type="number" id="loantenure"></td>
                 </tr>
 
                 <tr>
-                    <td><label for="">TENURE TYPE</label></td>
-                    <td><input type="number"></td>
+                    <td><label for="tenuretype">TENURE TYPE</label></td>
+                    <td><input type="number" id="tenuretype"></td>
                 </tr>
 
                 <tr>
-                    <td><label for="">EMI START DATE</label></td>
-                    <td><input type="date"></td>
+                    <td><label for="emistartdate">EMI START DATE</label></td>
+                    <td><input type="date" id="emistartdate"></td>
                 </tr>
 
                 <tr>
-                    <td><label for="">BUTTON</label></td>
+                    <td><label>BUTTON</label></td>
                     <td>
                         <button value="CALCULATE">CALCULATE</button>
                         <button value="RESET">RESET</button>

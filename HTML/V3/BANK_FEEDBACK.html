@@ -13,7 +13,7 @@
             BANK FEEDBACK
         </header>
     </center>
-     <nav align="center">
+    <nav align="center">
         <a href="MD_BANK.html">HOME</a> |
         <a href="Loans.html">LOANS</a> |
         <a href="BRANCHES.html">BRANCHES</a> |
@@ -31,19 +31,19 @@
             <table border align="center">
 
                 <tr>
-                    <td><label>NAME</label></td>
-                    <td><input type="text"></td>
+                    <td><label for="name">NAME</label></td>
+                    <td><input type="text" id="name"></td>
                 </tr>
 
                 <tr>
-                    <td><label>Email</label></td>
-                    <td><input type="email"></td>
+                    <td><label for="email">Email</label></td>
+                    <td><input type="email" id="email"></td>
                 </tr>
 
                 <tr>
-                    <td><label>BRANCH</label></td>
+                    <td><label for="branch">BRANCH</label></td>
                     <td>
-                        <select>
+                        <select id="branch">
                             <option value="HYDERABAD">HYDERABAD</option>
                             <option value="JAGATHGIR GUTTA">JAGATHGIR GUTTA</option>
                             <option value="KUKATPALLY">KUKATPALLY</option>
@@ -52,31 +52,41 @@
                 </tr>
 
                 <tr>
-                    <td><label>DOB</label></td>
-                    <td><input type="date"></td>
+                    <td><label for="dob">DOB</label></td>
+                    <td><input type="date" id="dob"></td>
                 </tr>
 
                 <tr>
                     <td><label>RATING</label></td>
                     <td>
-                        <input type="radio">EXCELLENT
-                        <input type="radio">GOOD
-                        <input type="radio">AVERAGE
+                        <input type="radio" id="excellent" name="rating">
+                        <label for="excellent">EXCELLENT</label>
+
+                        <input type="radio" id="good" name="rating">
+                        <label for="good">GOOD</label>
+
+                        <input type="radio" id="average" name="rating">
+                        <label for="average">AVERAGE</label>
                     </td>
                 </tr>
 
                 <tr>
                     <td><label>SERVICES USED</label></td>
                     <td>
-                        <input type="checkbox">ATM
-                        <input type="checkbox">LOAN
-                        <input type="checkbox">ACCOUNT
+                        <input type="checkbox" id="atm">
+                        <label for="atm">ATM</label>
+
+                        <input type="checkbox" id="loan">
+                        <label for="loan">LOAN</label>
+
+                        <input type="checkbox" id="account">
+                        <label for="account">ACCOUNT</label>
                     </td>
                 </tr>
 
                 <tr>
-                    <td><label>SUGGESTIONS</label></td>
-                    <td><textarea rows="10" cols="10"></textarea></td>
+                    <td><label for="suggestions">SUGGESTIONS</label></td>
+                    <td><textarea rows="10" cols="10" id="suggestions"></textarea></td>
                 </tr>
 
                 <tr>

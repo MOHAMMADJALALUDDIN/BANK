@@ -13,7 +13,8 @@
             CUSTOMER CREDIT APPLICATION
         </header>
     </center>
-     <nav align="center">
+
+    <nav align="center">
         <a href="#">HOME</a> |
         <a href="Loans.html">LOANS</a> |
         <a href="BRANCHES.html">BRANCHES</a> |
@@ -22,63 +23,66 @@
         <a href="LOAN_ELIGIBILTY_CHECK.html">LOAN ELIGIBILITY</a> |
         <a href="CUSTOMER_PROFILE_UPDATE.html">UPDATE_PROFILE</a> |
         <a href="EMI_CALCULATOR.html">EMI CALCULATOR</a> |
-        <a href="#">CARD APPLICATION</a>
-                <a href="BANK_FEEDBACK.html">FEEDBACK</a>
-
-
+        <a href="#">CARD APPLICATION</a> |
+        <a href="BANK_FEEDBACK.html">FEEDBACK</a>
     </nav>
- <hr>
+
+    <hr>
+
     <main>
         <form>
             <table border align="center">
 
                 <tr>
-                    <td><label>NAME</label></td>
-                    <td><input type="text"></td>
+                    <td><label for="name">NAME</label></td>
+                    <td><input type="text" id="name"></td>
                 </tr>
 
                 <tr>
-                    <td><label>Email</label></td>
-                    <td><input type="email"></td>
+                    <td><label for="email">Email</label></td>
+                    <td><input type="email" id="email"></td>
                 </tr>
 
                 <tr>
-                    <td><label>PHONE</label></td>
-                    <td><input type="tel"></td>
+                    <td><label for="phone">PHONE</label></td>
+                    <td><input type="tel" id="phone"></td>
                 </tr>
 
                 <tr>
-                    <td><label>SALARY</label></td>
-                    <td><input type="number"></td>
+                    <td><label for="salary">SALARY</label></td>
+                    <td><input type="number" id="salary"></td>
                 </tr>
 
                 <tr>
                     <td><label>EMPLOYMENT</label></td>
                     <td>
-                        <input type="radio" value="private">PRIVATE
-                        <input type="radio" value="GOVERNMENT">GOVERNMENT
+                        <input type="radio" id="private" name="employment" value="private">
+                        <label for="private">PRIVATE</label>
+
+                        <input type="radio" id="government" name="employment" value="GOVERNMENT">
+                        <label for="government">GOVERNMENT</label>
                     </td>
                 </tr>
 
                 <tr>
-                    <td><label>COMPANY Website</label></td>
-                    <td><input type="url"></td>
+                    <td><label for="website">COMPANY Website</label></td>
+                    <td><input type="url" id="website"></td>
                 </tr>
 
                 <tr>
-                    <td><label>RESUME</label></td>
-                    <td><INput type="file"></INput></td>
+                    <td><label for="resume">RESUME</label></td>
+                    <td><input type="file" id="resume"></td>
                 </tr>
 
                 <tr>
-                    <td><label>Address</label></td>
-                    <td><textarea rows="10" cols="10"></textarea></td>
+                    <td><label for="address">Address</label></td>
+                    <td><textarea rows="10" cols="10" id="address"></textarea></td>
                 </tr>
 
                 <tr>
-                    <td><label>CARD TYPE</label></td>
+                    <td><label for="cardtype">CARD TYPE</label></td>
                     <td>
-                        <select>
+                        <select id="cardtype">
                             <option value="SILVER">SILVER</option>
                             <option value="PLATINUM">PLATINUM</option>
                             <option value="GOLD">GOLD</option>
@@ -95,7 +99,9 @@
             </table>
         </form>
     </main>
- <hr>
+
+    <hr>
+
     <footer>
 
     </footer>

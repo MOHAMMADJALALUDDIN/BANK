@@ -8,11 +8,14 @@
 </head>
 
 <body>
-    
-       <center> <header>
+
+    <center>
+        <header>
             CUSTOMER REGISTRATION FORM
-        </header></center>
-         <nav align="center">
+        </header>
+    </center>
+
+    <nav align="center">
         <a href="MD_BANK.html">HOME</a> |
         <a href="Loans.html">LOANS</a> |
         <a href="BRANCHES.html">BRANCHES</a> |
@@ -21,57 +24,61 @@
         <a href="LOAN_ELIGIBILTY_CHECK.html">LOAN ELIGIBILITY</a> |
         <a href="CUSTOMER_PROFILE_UPDATE.html">UPDATE_PROFILE</a> |
         <a href="EMI_CALCULATOR.html">EMI CALCULATOR</a> |
-        <a href="CUSTOMER_CARD_APPLICATION.html">CARD APPLICATION</a>
+        <a href="CUSTOMER_CARD_APPLICATION.html">CARD APPLICATION</a> |
+        <a href="BANK_FEEDBACK.html">FEEDBACK</a>
     </nav>
-    
 
-<hr>
+    <hr>
+
     <main>
         <form>
             <table border align="center">
 
                 <tr>
-                    <td><label>CUSTOMER NAME</label></td>
-                    <td><input type="text"></td>
+                    <td><label for="customername">CUSTOMER NAME</label></td>
+                    <td><input type="text" id="customername"></td>
                 </tr>
 
                 <tr>
-                    <td><label>Password</label></td>
-                    <td><input type="password"></td>
+                    <td><label for="password">Password</label></td>
+                    <td><input type="password" id="password"></td>
                 </tr>
 
                 <tr>
-                    <td><label>CONFIRM Password</label></td>
-                    <td><input type="password"></td>
+                    <td><label for="confirmpassword">CONFIRM Password</label></td>
+                    <td><input type="password" id="confirmpassword"></td>
                 </tr>
 
                 <tr>
-                    <td><label>Email</label></td>
-                    <td><input type="email"></td>
+                    <td><label for="email">Email</label></td>
+                    <td><input type="email" id="email"></td>
                 </tr>
 
                 <tr>
-                    <td><label>Mobile</label></td>
-                    <td><input type="tel"></td>
+                    <td><label for="mobile">Mobile</label></td>
+                    <td><input type="tel" id="mobile"></td>
                 </tr>
 
                 <tr>
-                    <td><label>Date of Birth</label></td>
-                    <td><input type="date"></td>
+                    <td><label for="dob">Date of Birth</label></td>
+                    <td><input type="date" id="dob"></td>
                 </tr>
 
                 <tr>
                     <td><label>Gender</label></td>
                     <td>
-                        <input type="radio" value="Male">Male
-                        <input type="radio" value="FEMALE">FeMale
+                        <input type="radio" id="male" name="gender" value="Male">
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female" name="gender" value="FEMALE">
+                        <label for="female">FeMale</label>
                     </td>
                 </tr>
 
                 <tr>
-                    <td><label>ACCOUNT TYPE</label></td>
+                    <td><label for="accounttype">ACCOUNT TYPE</label></td>
                     <td>
-                        <select>
+                        <select id="accounttype">
                             <option value="select">SELECT</option>
                             <option value="SAVINGS">SAVING</option>
                             <option value="FEMALE">CURRENT</option>
@@ -80,23 +87,26 @@
                 </tr>
 
                 <tr>
-                    <td><label>AADHAAR NUMBER</label></td>
-                    <td><input type="number"></td>
+                    <td><label for="aadhaar">AADHAAR NUMBER</label></td>
+                    <td><input type="number" id="aadhaar"></td>
                 </tr>
 
                 <tr>
-                    <td><label>PAN UPLOAD</label></td>
-                    <td><INPUt type="file"></INPUt></td>
+                    <td><label for="pan">PAN UPLOAD</label></td>
+                    <td><input type="file" id="pan"></td>
                 </tr>
 
                 <tr>
-                    <td><label>Resident Address</label></td>
-                    <td><textarea rows="10" cols="10"></textarea></td>
+                    <td><label for="address">Resident Address</label></td>
+                    <td><textarea rows="10" cols="10" id="address"></textarea></td>
                 </tr>
 
                 <tr>
-                    <td><label>TERMS</label></td>
-                    <td><input type="checkbox" value="I AGREE">I AGREE</td>
+                    <td><label for="terms">TERMS</label></td>
+                    <td>
+                        <input type="checkbox" id="terms" value="I AGREE">
+                        <label for="terms">I AGREE</label>
+                    </td>
                 </tr>
 
                 <tr>
@@ -111,7 +121,9 @@
             </table>
         </form>
     </main>
- <hr>
+
+    <hr>
+
     <footer>
 
     </footer>

@@ -21,63 +21,68 @@
         <a href="CUSTOMER_REGISTRATION_FORM.html">REGISTER</a> |
         <a href="INTERNET_BANK_LOGIN.html">LOGIN</a> |
         <a href="#">LOAN ELIGIBILITY</a> |
-        <a href="CUSTOMER_PROFILE_UPDATE.html"></a> |
+        <a href="CUSTOMER_PROFILE_UPDATE.html">UPDATE_PROFILE</a> |
         <a href="EMI_CALCULATOR.html">EMI CALCULATOR</a> |
-        <a href="CUSTOMER_CARD_APPLICATION.html">CARD APPLICATION</a>
-            <a href="BANK_FEEDBACK.html">FEEDBACK</a>
-</nav>
-<hr>
+        <a href="CUSTOMER_CARD_APPLICATION.html">CARD APPLICATION</a> |
+        <a href="BANK_FEEDBACK.html">FEEDBACK</a>
+    </nav>
+
+    <hr>
+
     <main>
         <form bgcolor="grey">
             <table border align="center">
 
                 <tr>
-                    <td><label>FULL NAME</label></td>
-                    <td><input type="text"></td>
+                    <td><label for="fullname">FULL NAME</label></td>
+                    <td><input type="text" id="fullname"></td>
                 </tr>
 
                 <tr>
-                    <td><label>ANNUAL INCOME</label></td>
-                    <td><input type="number"></td>
+                    <td><label for="annualincome">ANNUAL INCOME</label></td>
+                    <td><input type="number" id="annualincome"></td>
                 </tr>
 
                 <tr>
-                    <td><label>EXISTING EMI</label></td>
-                    <td><input type="NUMBER"></td>
+                    <td><label for="existingemi">EXISTING EMI</label></td>
+                    <td><input type="number" id="existingemi"></td>
                 </tr>
 
                 <tr>
                     <td><label>EMPLOYMENT</label></td>
                     <td>
-                        <input type="radio" value="SALARIED">SALARIED
-                        <input type="radio" value="BUSINESS">BUSINESS
+                        <input type="radio" id="salaried" name="employment" value="SALARIED">
+                        <label for="salaried">SALARIED</label>
+
+                        <input type="radio" id="business" name="employment" value="BUSINESS">
+                        <label for="business">BUSINESS</label>
                     </td>
                 </tr>
 
                 <tr>
-                    <td><label>LOAN TYPE</label></td>
+                    <td><label for="loantype">LOAN TYPE</label></td>
                     <td>
-                        <SELEct>
-                            <OPTION>HOME</OPTION>
-                            <OPTION>BUSINESS</OPTION>
-                            <OPTION>Personal</OPTION>
-                        </SELEct>
+                        <select id="loantype">
+                            <option>HOME</option>
+                            <option>BUSINESS</option>
+                            <option>Personal</option>
+                        </select>
                     </td>
                 </tr>
 
                 <tr>
-                    <td><label>LOAN AMOUNT</label></td>
-                    <td><input type="number"></td>
+                    <td><label for="loanamount">LOAN AMOUNT</label></td>
+                    <td><input type="number" id="loanamount"></td>
                 </tr>
 
                 <tr>
-                    <td><label>START DATE</label></td>
-                    <td><input type="date"></td>
+                    <td><label for="startdate">START DATE</label></td>
+                    <td><input type="date" id="startdate"></td>
                 </tr>
 
                 <tr>
-                    <td><label>PURPOSE</label></td>
-                    <td><textarea rows="10" cols="10"></textarea></td>
+                    <td><label for="purpose">PURPOSE</label></td>
+                    <td><textarea rows="10" cols="10" id="purpose"></textarea></td>
                 </tr>
 
                 <tr>
@@ -91,6 +96,7 @@
 
             </table>
         </form>
+
         <hr>
     </main>
 
